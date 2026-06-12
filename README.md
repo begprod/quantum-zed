@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="" width="300" alt="Quantum Zed Theme Logo"/>
+  <img src="./assets/quantum_logo.png" width="300" alt="Quantum Zed Theme Logo"/>
 </p>
 
 <h3 align="center">
