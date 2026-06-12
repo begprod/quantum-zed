@@ -1,0 +1,31 @@
+<p align="center">
+  <img src="" width="300" alt="Quantum Zed Theme Logo"/>
+</p>
+
+<h3 align="center">
+  Quantum
+</h3>
+
+A dark theme for [Zed](https://zed.dev/) inspired by the space.
+
+## Previews
+
+<details>
+<summary>🚀 Quantum</summary>
+<img src=""/>
+</details>
+
+## Usage
+
+1. Open Zed.
+2. Open the command palette (<kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>) and enter _extensions_.
+3. Search for the _Quantum_ extension and install.
+4. Enter _theme selector: toggle_ in the command palette and select the Quantum in your preferred flavor in the dropdown.
+
+## Author
+
+Andrej Aratov
+
+## License
+
+[MIT License]()
