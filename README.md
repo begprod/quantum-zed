@@ -7,9 +7,7 @@
 </h3>
 
 <p align="center">
-  
   A dark theme for [Zed](https://zed.dev/) inspired by the space.
-  
 </p>
 
 ## Previews
