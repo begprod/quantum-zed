@@ -3,19 +3,16 @@
 </p>
 
 <h3 align="center">
-  Quantum
+  🚀 Quantum
 </h3>
 
 <p align="center">
-  A dark theme for [Zed](https://zed.dev/) inspired by the space.
+  A dark theme for Zed inspired by the space.
 </p>
 
 ## Previews
 
-<details>
-<summary>🚀 Quantum</summary>
-<img src=""/>
-</details>
+<img src="./assets/screenshot.png"/>
 
 ## Usage
 
