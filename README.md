@@ -10,8 +10,6 @@
   A dark theme for Zed inspired by the space.
 </p>
 
-## Previews
-
 <img src="./assets/screenshot.png"/>
 
 ## Usage
