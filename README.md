@@ -25,4 +25,4 @@ Andrej Aratov
 
 ## License
 
-[MIT License]()
+[MIT License](https://github.com/begprod/quantum-zed/blob/main/LICENSE)
