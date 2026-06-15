@@ -295,7 +295,7 @@
         "scrollbar.track.border": "#1d283300",
         "scrollbar.thumb.border": "#47515e",
         "scrollbar.thumb.hover_background": "#85dda2",
-        "scrollbar_thumb.background": "#303f51",
+        "scrollbar.thumb.background": "#303f51",
 
         "status_bar.foreground": "#ff0000",
         "tab.active_foreground": "#ff0000",
